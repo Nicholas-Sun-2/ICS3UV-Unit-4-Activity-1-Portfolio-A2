@@ -5,10 +5,10 @@
  * @fileoverview Prints all even numbers between 2 odd numbers.
  */
 
-let start: number = parseInt(
+const start: number = parseInt(
   prompt("Choose a starting value. It must be an odd number.") || "1",
 );
-let end: number = parseInt(
+const end: number = parseInt(
   prompt("Choose an ending value. It must be an odd number.") || "1",
 );
 
